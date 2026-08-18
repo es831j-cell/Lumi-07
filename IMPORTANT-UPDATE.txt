@@ -1,0 +1,11 @@
+LUMI v0.7 PRIVATE MODE CUMULATIVE UPDATE
+
+Install this APK over the previously installed Lumi version.
+Do NOT uninstall Lumi first.
+Package: com.distressedelk.lumi
+Version code: 7
+
+New in this version:
+Everything in v0.6 plus an adults-only Private Mode with explicit opt-in, biometric/device-credential gate, private session timeout, screenshot blocking, overlay suppression, separate private memories and selectable private conversational tone.
+
+Private Mode changes Lumi's interaction style only. Core consent, safety, authentication and privacy boundaries remain active.
